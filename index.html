@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Price Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Stock Price Tracker</h1>
+    <form id="searchForm">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Enter Company Name or Symbol"
+        aria-label="Company Name or Symbol"
+        required
+      />
+      <button type="submit" id="searchBtn">Search</button>
+    </form>
+    <div id="result">
+        <p>Enter a stock symbol like 'IBM' or a company name like 'Tesla' to begin.</p>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
